@@ -1,1 +1,22 @@
+/* ====== BASE & CUSTOM PROPERTIES ====== */
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  --color-primary: #6B4423;
+  --color-primary-dark: #4A2E18;
+  --color-accent: #C4A35A;
+  --color-bg: #FFF8E7;
+  --color-bg-alt: #F3E5D0;
+  --color-text: #3A2418;
+  --color-text-light: #FFFFFF;
+  --font-main: "Source Sans 3", "Segoe UI", sans-serif;
+  --font-heading: "Libre Baskerville", Georgia, serif;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 2rem;
+  --max-width: 900px;
+}
+
 
