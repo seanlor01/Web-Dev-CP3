@@ -246,3 +246,16 @@ footer p {
   font-size: 0.875rem;
   color: var(--color-text-light);
 }
+
+/* ====== RESPONSIVE BASELINE ====== */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@media (max-width: 767px) {
+  nav ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}
