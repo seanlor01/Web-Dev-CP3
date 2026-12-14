@@ -4,13 +4,13 @@
 }
 
 :root {
-  --color-primary: #6B4423;
-  --color-primary-dark: #4A2E18;
-  --color-accent: #C4A35A;
-  --color-bg: #FFF8E7;
-  --color-bg-alt: #F3E5D0;
-  --color-text: #3A2418;
-  --color-text-light: #FFFFFF;
+  --color-primary: #6B4423;  /* === main brand color (header, headings) === */
+  --color-primary-dark: #4A2E18;  /* === darker shade for hover/footer === */
+  --color-accent: #C4A35A;  /* === highlight color (current page, focus) === */
+  --color-bg: #FFF8E7;  /* === page background === */
+  --color-bg-alt: #F3E5D0; /* === alternate background (forms, tables) === */
+  --color-text: #3A2418;  /* === normal text === */
+  --color-text-light: #FFFFFF;  /* === text on dark backgrounds === */
   --font-main: "Source Sans 3", "Segoe UI", sans-serif;
   --font-heading: "Libre Baskerville", Georgia, serif;
   --spacing-sm: 0.5rem;
@@ -19,4 +19,11 @@
   --max-width: 900px;
 }
 
-
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-main);
+  font-size: 1rem;
+  line-height: 1.6;
+}
